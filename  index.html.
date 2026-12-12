@@ -1,95 +1,204 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SAX KING — Official website of an international alto saxophone artist.">
-  <title>SAX KING | Official Artist</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: #08090c;
-      color: #fff;
-      font-family: Arial, sans-serif;
-    }
-    header {
-      padding: 28px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #292929;
-    }
-    .logo { font-size: 25px; letter-spacing: 5px; font-weight: bold; }
-    nav a {
-      color: #aaa;
-      text-decoration: none;
-      margin-left: 22px;
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
-    .hero {
-      min-height: 82vh;
-      padding: 100px 8%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: radial-gradient(ellipse at 80% 50%, #30204c, #08090c 65%);
-    }
-    .tag { color: #bd91ff; letter-spacing: 5px; font-size: 12px; }
-    h1 { font-size: clamp(65px, 13vw, 145px); letter-spacing: -5px; margin: 20px 0; }
-    .hero p { color: #aaa; font-size: 18px; max-width: 500px; line-height: 1.7; }
-    .button {
-      display: inline-block;
-      margin-top: 35px;
-      padding: 17px 28px;
-      border: 1px solid #b58aff;
-      color: white;
-      text-decoration: none;
-      width: fit-content;
-      letter-spacing: 2px;
-    }
-    section { padding: 90px 8%; }
-    h2 { font-size: 38px; margin-bottom: 25px; }
-    section p { color: #aaa; line-height: 1.8; max-width: 650px; }
-    footer {
-      padding: 30px 8%;
-      border-top: 1px solid #292929;
-      color: #777;
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
-    @media(max-width:600px) {
-      header { padding: 22px 5%; }
-      nav a { margin-left: 8px; font-size: 10px; }
-      h1 { letter-spacing: -3px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="SAX KING — Independent saxophone artist. Music, performances and international bookings.">
+<title>SAX KING | Official Artist</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#080808;color:#fff;
+ font-family:Arial,Helvetica,sans-serif;
+}
+:root{--gold:#d6b46a;--muted:#aaa}
+header{
+ height:85px;padding:0 8%;
+ display:flex;align-items:center;
+ justify-content:space-between;
+ border-bottom:1px solid #29251c;
+ position:sticky;top:0;background:#080808ed;
+ z-index:10;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:4px}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:30px}
+nav a{
+ color:#ddd;text-decoration:none;
+ font-size:11px;letter-spacing:2px;
+}
+nav a:hover{color:var(--gold)}
+.hero{
+ min-height:650px;padding:100px 9%;
+ display:flex;align-items:center;
+ position:relative;overflow:hidden;
+ background:
+ radial-gradient(ellipse at 80% 50%,#49381755,transparent 45%),
+ linear-gradient(110deg,#080808 45%,#17130c);
+}
+.hero:after{
+ content:"";position:absolute;
+ width:420px;height:420px;
+ border:1px solid #b8954a55;
+ border-radius:50%;right:5%;top:15%;
+ box-shadow:0 0 100px #b8954a12;
+}
+.hero-content{position:relative;z-index:2}
+.eyebrow{
+ color:var(--gold);letter-spacing:5px;
+ font-size:11px;margin-bottom:28px;
+}
+h1{
+ font-size:clamp(65px,12vw,125px);
+ line-height:.85;letter-spacing:-7px;
+ font-weight:900;
+}
+h1 span{color:var(--gold)}
+.hero p{
+ color:#bbb;max-width:450px;
+ line-height:1.8;margin:30px 0;
+ font-size:15px;
+}
+.btn{
+ display:inline-block;padding:16px 28px;
+ border:1px solid var(--gold);
+ color:var(--gold);text-decoration:none;
+ font-size:11px;letter-spacing:2px;
+ transition:.3s;
+}
+.btn:hover{background:var(--gold);color:#080808}
+.section{padding:100px 9%}
+.section-label{
+ color:var(--gold);font-size:11px;
+ letter-spacing:4px;margin-bottom:18px;
+}
+h2{font-size:clamp(35px,6vw,60px);margin-bottom:28px}
+.about-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:60px;align-items:center;
+}
+.about-visual{
+ min-height:330px;background:
+ radial-gradient(circle at 50% 50%,#785c2c55,transparent 50%),
+ linear-gradient(145deg,#17130c,#080808);
+ border:1px solid #39301e;
+ display:flex;align-items:center;justify-content:center;
+}
+.about-visual strong{
+ font-size:65px;letter-spacing:-5px;color:#d6b46a22;
+}
+.description{color:#aaa;line-height:2;font-size:15px}
+.music{
+ background:#101010;
+ border-top:1px solid #29251c;
+ border-bottom:1px solid #29251c;
+}
+.music-card{
+ border:1px solid #39301e;padding:35px;
+ display:flex;justify-content:space-between;
+ align-items:center;gap:20px;
+}
+.music-card h3{font-size:21px;margin-bottom:10px}
+.music-card p{color:#999;font-size:13px}
+.contact{text-align:center}
+.contact p{color:#aaa;line-height:2;margin-bottom:30px}
+footer{
+ padding:35px 9%;border-top:1px solid #29251c;
+ display:flex;justify-content:space-between;
+ gap:20px;flex-wrap:wrap;
+ color:#888;font-size:11px;letter-spacing:1px;
+}
+footer span{color:var(--gold)}
+@media(max-width:650px){
+ header{padding:0 5%;height:75px}
+ .logo{font-size:19px}
+ nav{gap:12px}
+ nav a{font-size:9px;letter-spacing:1px}
+ .hero{min-height:570px;padding:80px 7%}
+ h1{letter-spacing:-4px}
+ .section{padding:75px 7%}
+ .about-grid{grid-template-columns:1fr;gap:30px}
+ .music-card{flex-direction:column;align-items:flex-start}
+}
+</style>
 </head>
+
 <body>
-  <header>
-    <div class="logo">SAX KING</div>
-    <nav>
-      <a href="#about">ABOUT</a>
-      <a href="#music">MUSIC</a>
-    </nav>
-  </header>
-  <main>
-    <div class="hero">
-      <div class="tag">INDEPENDENT ARTIST</div>
-      <h1>SAX KING.</h1>
-      <p>The sound of the saxophone. A unique musical identity. An international vision.</p>
-      <a class="button" href="#music">DISCOVER THE MUSIC</a>
-    </div>
-    <section id="about">
-      <h2>THE ARTIST</h2>
-      <p>SAX KING is an independent alto saxophone artist building a distinctive musical identity from Haiti to the world.</p>
-    </section>
-    <section id="music">
-      <h2>THE MUSIC</h2>
-      <p>Original performances. Musical expression. A sound without borders.</p>
-    </section>
-  </main>
-  <footer>© 2026 SAX KING — OFFICIAL WEBSITE</footer>
+
+<header>
+ <div class="logo">SAX <span>KING</span></div>
+ <nav>
+  <a href="#about">ABOUT</a>
+  <a href="#music">MUSIC</a>
+  <a href="#contact">CONTACT</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">INDEPENDENT ARTIST · HAITI</div>
+  <h1>SAX<br><span>KING.</span></h1>
+  <p>
+   The sound of the saxophone.
+   A unique musical identity.
+   An international vision.
+  </p>
+  <a href="#music" class="btn">DISCOVER MY MUSIC ↗</a>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="about-grid">
+  <div>
+   <div class="section-label">THE ARTIST</div>
+   <h2>Beyond<br>the sound.</h2>
+   <p class="description">
+    SAX KING is an independent saxophone artist
+    building a distinctive musical identity.
+    Driven by passion, creativity and the power
+    of music, every performance tells a story.
+    From Haiti to the world, the vision is
+    international.
+   </p>
+  </div>
+  <div class="about-visual">
+   <strong>SAX KING</strong>
+  </div>
+ </div>
+</section>
+
+<section class="section music" id="music">
+ <div class="section-label">LISTEN & EXPERIENCE</div>
+ <h2>The music.</h2>
+ <div class="music-card">
+  <div>
+   <h3>Original performances</h3>
+   <p>Music, saxophone sessions and live performances.</p>
+  </div>
+  <a href="#contact" class="btn">EXPLORE ↗</a>
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="section-label">CONNECT WITH SAX KING</div>
+ <h2>Let's create<br>something timeless.</h2>
+ <p>
+  For performances, collaborations and professional inquiries.
+ </p>
+ <a href="mailto:" class="btn">CONTACT & BOOKING ↗</a>
+</section>
+</main>
+
+<footer>
+ <div>© 2026 <span>SAX KING</span>. ALL RIGHTS RESERVED.</div>
+ <div>INDEPENDENT ARTIST · HAITI</div>
+</footer>
+
 </body>
 </html>
+>
